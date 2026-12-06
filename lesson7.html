@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Lesson 7: HTML Links and Images | Learn HTML</title>
+    
+<style>
+     { box-sizing: border-box; }
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #fff7fb;
+        color: #493342;
+        line-height: 1.6;
+    }
+    header {
+        background: #ffe0ee;
+        padding: 22px 6%;
+        border-bottom: 4px solid #f3a6c8;
+    }
+    header h1 { color: #c94f87; margin: 0 0 12px; }
+    nav { display: flex; flex-wrap: wrap; gap: 10px 22px; }
+    nav a {
+        color: #9e3769;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover { color: #e05b9a; text-decoration: underline; }
+    main { width: min(900px, 92%); margin: 28px auto; }
+    .hero, .card, .lesson-box, .output {
+        background: white;
+        border: 1px solid #f4c7dc;
+        border-radius: 16px;
+        padding: 22px;
+        margin: 18px 0;
+        box-shadow: 0 4px 14px rgba(190, 91, 139, .08);
+    }
+    h1, h2, h3 { color: #c94f87; line-height: 1.25; }
+    .hero { background: #fff0f6; text-align: center; padding: 34px 22px; }
+    .pink-button, .lesson-link {
+        display: inline-block;
+        background: #d95d98;
+        color: white;
+        padding: 11px 18px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: bold;
+        border: 0;
+        cursor: pointer;
+        margin: 6px 5px 6px 0;
+    }
+    .pink-button:hover, .lesson-link:hover { background: #b9437c; }
+    .lesson-link { display: block; background: #fff0f6; color: #9e3769; border: 1px solid #f1bad3; }
+    pre {
+        background: #fff0f6;
+        color: #62364e;
+        border-left: 5px solid #e58bb6;
+        border-radius: 8px;
+        padding: 16px;
+        overflow-x: auto;
+        white-space: pre-wrap;
+    }
+    code { color: #9e3769; }
+    textarea {
+        width: 100%;
+        min-height: 190px;
+        padding: 14px;
+        border: 2px solid #edb3ce;
+        border-radius: 10px;
+        font-family: monospace;
+        font-size: 14px;
+        background: #fffafd;
+    }
+    iframe {
+        width: 100%;
+        min-height: 180px;
+        border: 2px solid #edb3ce;
+        border-radius: 10px;
+        background: white;
+    }
+    .lesson-nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 10px;
+        border-top: 1px solid #f1c5d9;
+        margin-top: 28px;
+        padding-top: 18px;
+    }
+    footer {
+        text-align: center;
+        padding: 22px;
+        background: #ffe0ee;
+        color: #8f3b65;
+        margin-top: 40px;
+    }
+   
+</style>
+
+</head>
+<body>
+<header>
+    <h1>🎀 Learn HTML with Jhinky & Allaikha</h1>
+    <nav>
+        <a href="intro.html">Home</a>
+        <a href="lesson1-7.html">Lessons</a>
+        <a href="practice.html">Practice</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+<main>
+       <section class="lesson-box">
+      <h1>Lesson 7: HTML Links and Images</h1>
+      <p>Links help visitors move to another webpage or section. Images add pictures to a webpage.</p>
+
+      <h2>HTML Links</h2>
+      <p>The <code>&lt;a&gt;</code> element creates a link. The <code>href</code> attribute tells the browser where the link should go.</p>
+
+      <h2>HTML Images</h2>
+      <p>The <code>&lt;img&gt;</code> element displays an image. It commonly uses <code>src</code> for the image file and <code>alt</code> for a text description.</p>
+
+      <h2>Code Example</h2>
+<pre>
+&lt;a href="https://www.google.com"&gt;Visit Google&lt;/a&gt;
+&lt;img src="phs logo.png" alt="Pinagbuhatan High School" width="100" height="100"&lt;/img&gt;
+&lt;img src="phs logo" alt="Pinagbuhatan High School" width="100" height="100"&lt;/img&gt;
+</pre>
+
+       <h2>Expected Output</h2>
+ <div class="output">
+       <a href="https://www.google.com">Visit Google</a>
+    <br>
+   <img src="phs logo.png" alt="Pinagbuhatan High School" width="100" hieght="100"
+    <hr>
+    <img src="phs logo" alt="Pinagbuhatan High School" width="100" hieght="100"</img>
+
+</div>
+
+<div class="lesson-nav">
+<a class="pink-button" href="lesson6.html"> Previous Lesson</a>
+<a class="pink-button" href="practice.html">Go to Practice</a>
+</div>
+</section>
+</main>
+<footer>♡ Website Made By Jhinky Sausa & Allaikha Baraquiel | Grade 10 - Scorpius | Learn, Code, and Create! ♡</footer>
+>
+</body>
+</html>
